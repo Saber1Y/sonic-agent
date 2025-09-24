@@ -1,5 +1,5 @@
 import WebSocket from "ws";
-import { bot } from "./bot.js";
+import { bot } from "./index.js";
 
 // helper: send whale alerts
 function sendWhaleAlert(message) {
