@@ -1,8 +1,9 @@
 {
   "name": "sonic-agent",
   "version": "1.0.0",
-   "description": "Sonic AI Alpha Hunter",
+  "description": "Sonic AI Alpha Hunter",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "start": "node goldrush.js",
     "test": "echo \"Error: no test specified\" && exit 1"
